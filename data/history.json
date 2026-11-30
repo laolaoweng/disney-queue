@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T02:25:57Z",
+  "generatedAt": "2026-11-30T11:58:05Z",
   "source": "data/history/*.jsonl",
   "days": [
     "2026-11-17",
@@ -202,12 +202,17 @@
           ]
         },
         "2026-11-30": {
-          "avg": 5,
-          "samples": 1,
+          "avg": 7.5,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
               "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 10,
               "samples": 1
             }
           ]
@@ -612,12 +617,17 @@
           ]
         },
         "2026-11-30": {
-          "avg": 20,
-          "samples": 1,
+          "avg": 30,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
               "wait": 20,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 40,
               "samples": 1
             }
           ]
@@ -808,10 +818,15 @@
         },
         "2026-11-30": {
           "avg": 0,
-          "samples": 1,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
+              "wait": 0,
+              "samples": 1
+            },
+            {
+              "hour": 19,
               "wait": 0,
               "samples": 1
             }
@@ -1023,10 +1038,15 @@
         },
         "2026-11-30": {
           "avg": 5,
-          "samples": 1,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 19,
               "wait": 5,
               "samples": 1
             }
@@ -1238,10 +1258,15 @@
         },
         "2026-11-30": {
           "avg": 40,
-          "samples": 1,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
+              "wait": 40,
+              "samples": 1
+            },
+            {
+              "hour": 19,
               "wait": 40,
               "samples": 1
             }
@@ -1601,12 +1626,17 @@
           ]
         },
         "2026-11-30": {
-          "avg": 60,
-          "samples": 1,
+          "avg": 70,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
               "wait": 60,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 80,
               "samples": 1
             }
           ]
@@ -1787,10 +1817,15 @@
         },
         "2026-11-30": {
           "avg": 0,
-          "samples": 1,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
+              "wait": 0,
+              "samples": 1
+            },
+            {
+              "hour": 19,
               "wait": 0,
               "samples": 1
             }
@@ -1997,10 +2032,15 @@
         },
         "2026-11-30": {
           "avg": 30,
-          "samples": 1,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
+              "wait": 30,
+              "samples": 1
+            },
+            {
+              "hour": 19,
               "wait": 30,
               "samples": 1
             }
@@ -2381,12 +2421,17 @@
           ]
         },
         "2026-11-30": {
-          "avg": 15,
-          "samples": 1,
+          "avg": 17.5,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
               "wait": 15,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 20,
               "samples": 1
             }
           ]
@@ -2591,12 +2636,17 @@
           ]
         },
         "2026-11-30": {
-          "avg": 45,
-          "samples": 1,
+          "avg": 35,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
               "wait": 45,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 25,
               "samples": 1
             }
           ]
@@ -2806,12 +2856,17 @@
           ]
         },
         "2026-11-30": {
-          "avg": 70,
-          "samples": 1,
+          "avg": 65,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
               "wait": 70,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 60,
               "samples": 1
             }
           ]
@@ -3021,12 +3076,17 @@
           ]
         },
         "2026-11-30": {
-          "avg": 10,
-          "samples": 1,
+          "avg": 15,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
               "wait": 10,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 20,
               "samples": 1
             }
           ]
@@ -3236,12 +3296,17 @@
           ]
         },
         "2026-11-30": {
-          "avg": 5,
-          "samples": 1,
+          "avg": 7.5,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
               "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 10,
               "samples": 1
             }
           ]
@@ -3615,12 +3680,17 @@
           ]
         },
         "2026-11-30": {
-          "avg": 35,
-          "samples": 1,
+          "avg": 22.5,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
               "wait": 35,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 10,
               "samples": 1
             }
           ]
@@ -3830,12 +3900,17 @@
           ]
         },
         "2026-11-30": {
-          "avg": 90,
-          "samples": 1,
+          "avg": 65,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
               "wait": 90,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 40,
               "samples": 1
             }
           ]
@@ -4041,10 +4116,15 @@
         },
         "2026-11-30": {
           "avg": 0,
-          "samples": 1,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
+              "wait": 0,
+              "samples": 1
+            },
+            {
+              "hour": 19,
               "wait": 0,
               "samples": 1
             }
@@ -4255,12 +4335,17 @@
           ]
         },
         "2026-11-30": {
-          "avg": 35,
-          "samples": 1,
+          "avg": 22.5,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
               "wait": 35,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 10,
               "samples": 1
             }
           ]
@@ -4963,10 +5048,15 @@
         },
         "2026-11-30": {
           "avg": 30,
-          "samples": 1,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
+              "wait": 30,
+              "samples": 1
+            },
+            {
+              "hour": 19,
               "wait": 30,
               "samples": 1
             }
@@ -5178,10 +5268,15 @@
         },
         "2026-11-30": {
           "avg": 40,
-          "samples": 1,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
+              "wait": 40,
+              "samples": 1
+            },
+            {
+              "hour": 19,
               "wait": 40,
               "samples": 1
             }
@@ -5382,12 +5477,17 @@
           ]
         },
         "2026-11-30": {
-          "avg": 110,
-          "samples": 1,
+          "avg": 70,
+          "samples": 2,
           "hourly": [
             {
               "hour": 10,
               "wait": 110,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 30,
               "samples": 1
             }
           ]
