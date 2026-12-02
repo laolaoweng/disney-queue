@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T16:46:05Z",
+  "generatedAt": "2026-12-02T14:10:16Z",
   "source": "data/history/*.jsonl",
   "days": [
     "2026-11-19",
