@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T07:36:45Z",
+  "generatedAt": "2026-12-05T16:33:20Z",
   "source": "data/history/*.jsonl",
   "days": [
-    "2026-11-21",
     "2026-11-22",
     "2026-11-23",
     "2026-11-24",
@@ -16,29 +15,14 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "attractions": {
     "attDumboFlyingElephant": {
       "name": "小飞象",
       "land": "奇想花园",
       "days": {
-        "2026-11-21": {
-          "avg": 32.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 17.5,
           "samples": 2,
@@ -197,22 +181,6 @@
       "name": "幻想曲旋转木马",
       "land": "奇想花园",
       "days": {
-        "2026-11-21": {
-          "avg": 22.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 7.5,
           "samples": 2,
@@ -396,22 +364,6 @@
       "name": "巴斯光年星际营救",
       "land": "明日世界",
       "days": {
-        "2026-11-21": {
-          "avg": 7.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 7.5,
           "samples": 2,
@@ -579,22 +531,6 @@
       "name": "喷气背包飞行器",
       "land": "明日世界",
       "days": {
-        "2026-11-21": {
-          "avg": 32.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 12.5,
           "samples": 2,
@@ -778,22 +714,6 @@
       "name": "创极速光轮",
       "land": "明日世界",
       "days": {
-        "2026-11-21": {
-          "avg": 67.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 30,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 105,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 62.5,
           "samples": 2,
@@ -962,11 +882,11 @@
         }
       }
     },
-    "attHunnyPotSpin": {
-      "name": "旋转疯蜜罐",
+    "attAdventuresWinniePooh": {
+      "name": "小熊维尼历险记",
       "land": "梦幻世界",
       "days": {
-        "2026-11-21": {
+        "2026-11-22": {
           "avg": 22.5,
           "samples": 2,
           "hourly": [
@@ -982,6 +902,168 @@
             }
           ]
         },
+        "2026-11-23": {
+          "avg": 32.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 35,
+              "samples": 1
+            },
+            {
+              "hour": 17,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-24": {
+          "avg": 35,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 35,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-25": {
+          "avg": 20,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 17,
+              "wait": 35,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-26": {
+          "avg": 45,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 60,
+              "samples": 1
+            },
+            {
+              "hour": 18,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-27": {
+          "avg": 42.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 45,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-28": {
+          "avg": 32.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 40,
+              "samples": 1
+            },
+            {
+              "hour": 18,
+              "wait": 25,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-29": {
+          "avg": 37.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 55,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-30": {
+          "avg": 30,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 30,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-01": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-04": {
+          "avg": 35,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 35,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 35,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 15,
+              "wait": 35,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
+    "attHunnyPotSpin": {
+      "name": "旋转疯蜜罐",
+      "land": "梦幻世界",
+      "days": {
         "2026-11-22": {
           "avg": 17.5,
           "samples": 2,
@@ -1165,22 +1247,6 @@
       "name": "小飞侠天空奇遇",
       "land": "梦幻世界",
       "days": {
-        "2026-11-21": {
-          "avg": 32.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 20,
           "samples": 2,
@@ -1359,22 +1425,6 @@
       "name": "七个小矮人矿山车",
       "land": "梦幻世界",
       "days": {
-        "2026-11-21": {
-          "avg": 90,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 45,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 135,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 75,
           "samples": 2,
@@ -1558,22 +1608,6 @@
       "name": "晶彩奇航",
       "land": "梦幻世界",
       "days": {
-        "2026-11-21": {
-          "avg": 12.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 5,
           "samples": 2,
@@ -1752,22 +1786,6 @@
       "name": "古迹探索营的绳索挑战道",
       "land": "探险岛",
       "days": {
-        "2026-11-21": {
-          "avg": 22.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 27.5,
           "samples": 2,
@@ -1931,26 +1949,172 @@
         }
       }
     },
-    "attSoaringOverHorizon": {
-      "name": "翱翔•飞越地平线",
+    "attRoaringRapids": {
+      "name": "雷鸣山漂流",
       "land": "探险岛",
       "days": {
-        "2026-11-21": {
-          "avg": 60,
+        "2026-11-22": {
+          "avg": 15,
           "samples": 2,
           "hourly": [
             {
               "hour": 8,
-              "wait": 30,
+              "wait": 5,
               "samples": 1
             },
             {
               "hour": 15,
-              "wait": 90,
+              "wait": 25,
               "samples": 1
             }
           ]
         },
+        "2026-11-23": {
+          "avg": 10,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 10,
+              "samples": 1
+            },
+            {
+              "hour": 17,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-24": {
+          "avg": 15,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 15,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-25": {
+          "avg": 7.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 17,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-26": {
+          "avg": 57.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 75,
+              "samples": 1
+            },
+            {
+              "hour": 18,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-27": {
+          "avg": 55,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 75,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 35,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-28": {
+          "avg": 45,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 75,
+              "samples": 1
+            },
+            {
+              "hour": 18,
+              "wait": 15,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-11-30": {
+          "avg": 22.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 35,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-01": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-04": {
+          "avg": 15,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 15,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 75,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 15,
+              "wait": 75,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
+    "attSoaringOverHorizon": {
+      "name": "翱翔•飞越地平线",
+      "land": "探险岛",
+      "days": {
         "2026-11-22": {
           "avg": 45,
           "samples": 2,
@@ -2134,22 +2298,6 @@
       "name": "古迹探索营的探索步行道",
       "land": "探险岛",
       "days": {
-        "2026-11-21": {
-          "avg": 0,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 0,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 0,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 0,
           "samples": 2,
@@ -2312,22 +2460,6 @@
       "name": "加勒比海盗——沉落宝藏之战",
       "land": "宝藏湾",
       "days": {
-        "2026-11-21": {
-          "avg": 27.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 50,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 12.5,
           "samples": 2,
@@ -2506,22 +2638,6 @@
       "name": "抱抱龙冲天赛车",
       "land": "迪士尼·皮克斯玩具总动员",
       "days": {
-        "2026-11-21": {
-          "avg": 55,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 20,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 90,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 40,
           "samples": 2,
@@ -2619,22 +2735,6 @@
       "name": "弹簧狗团团转",
       "land": "迪士尼·皮克斯玩具总动员",
       "days": {
-        "2026-11-21": {
-          "avg": 32.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 22.5,
           "samples": 2,
@@ -2813,22 +2913,6 @@
       "name": "胡迪牛仔嘉年华",
       "land": "迪士尼·皮克斯玩具总动员",
       "days": {
-        "2026-11-21": {
-          "avg": 32.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 22.5,
           "samples": 2,
@@ -3012,22 +3096,6 @@
       "name": "疯狂动物城：热力追踪",
       "land": "疯狂动物城",
       "days": {
-        "2026-11-21": {
-          "avg": 80,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 40,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 120,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 100,
           "samples": 2,
@@ -3211,17 +3279,6 @@
       "name": "漫威英雄总部 – 变身钢铁侠",
       "land": "奇想花园",
       "days": {
-        "2026-11-21": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 5,
           "samples": 1,
@@ -3379,17 +3436,6 @@
       "name": "漫威英雄总部",
       "land": "奇想花园",
       "days": {
-        "2026-11-21": {
-          "avg": 0,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 0,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 0,
           "samples": 1,
@@ -3547,17 +3593,6 @@
       "name": "皮克斯奇旅",
       "land": "明日世界",
       "days": {
-        "2026-11-21": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 5,
           "samples": 1,
@@ -3685,17 +3720,6 @@
       "name": "太空对话史迪奇",
       "land": "明日世界",
       "days": {
-        "2026-11-21": {
-          "avg": 15,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 15,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 15,
           "samples": 1,
@@ -3768,17 +3792,6 @@
       "name": "创界：雪佛兰数字挑战",
       "land": "明日世界",
       "days": {
-        "2026-11-21": {
-          "avg": 0,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 0,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 0,
           "samples": 1,
@@ -3916,195 +3929,6 @@
             {
               "hour": 15,
               "wait": 0,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attAdventuresWinniePooh": {
-      "name": "小熊维尼历险记",
-      "land": "梦幻世界",
-      "days": {
-        "2026-11-21": {
-          "avg": 50,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 50,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-22": {
-          "avg": 22.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-23": {
-          "avg": 32.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 35,
-              "samples": 1
-            },
-            {
-              "hour": 17,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-24": {
-          "avg": 35,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 35,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-25": {
-          "avg": 20,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 17,
-              "wait": 35,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-26": {
-          "avg": 45,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 60,
-              "samples": 1
-            },
-            {
-              "hour": 18,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-27": {
-          "avg": 42.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 45,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-28": {
-          "avg": 32.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 40,
-              "samples": 1
-            },
-            {
-              "hour": 18,
-              "wait": 25,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-29": {
-          "avg": 37.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 55,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-30": {
-          "avg": 30,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 30,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 35,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 35,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 35,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 35,
               "samples": 1
             }
           ]
@@ -4115,17 +3939,6 @@
       "name": "爱丽丝梦游仙境迷宫",
       "land": "梦幻世界",
       "days": {
-        "2026-11-21": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 5,
           "samples": 1,
@@ -4258,17 +4071,6 @@
       "name": "漫游童话时光",
       "land": "梦幻世界",
       "days": {
-        "2026-11-21": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 5,
           "samples": 1,
@@ -4385,17 +4187,6 @@
       "name": "小勇者营地",
       "land": "探险岛",
       "days": {
-        "2026-11-21": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 5,
           "samples": 1,
@@ -4534,194 +4325,10 @@
         }
       }
     },
-    "attRoaringRapids": {
-      "name": "雷鸣山漂流",
-      "land": "探险岛",
-      "days": {
-        "2026-11-21": {
-          "avg": 60,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-22": {
-          "avg": 15,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 25,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-23": {
-          "avg": 10,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 10,
-              "samples": 1
-            },
-            {
-              "hour": 17,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-24": {
-          "avg": 15,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 15,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-25": {
-          "avg": 7.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 17,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-26": {
-          "avg": 57.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 75,
-              "samples": 1
-            },
-            {
-              "hour": 18,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-27": {
-          "avg": 55,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 75,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 35,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-28": {
-          "avg": 45,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 75,
-              "samples": 1
-            },
-            {
-              "hour": 18,
-              "wait": 15,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-11-30": {
-          "avg": 22.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 35,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 15,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 15,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 75,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 75,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
     "attShipwreckShore": {
       "name": "船奇戏水滩",
       "land": "宝藏湾",
       "days": {
-        "2026-11-21": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 5,
           "samples": 1,
@@ -4849,17 +4456,6 @@
       "name": "探秘海妖复仇号",
       "land": "宝藏湾",
       "days": {
-        "2026-11-21": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
         "2026-11-22": {
           "avg": 5,
           "samples": 1,
