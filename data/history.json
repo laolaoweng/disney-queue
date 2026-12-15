@@ -1,9 +1,8 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T23:32:58Z",
+  "generatedAt": "2026-12-15T16:58:13Z",
   "source": "data/history/*.jsonl",
   "days": [
-    "2026-12-01",
     "2026-12-02",
     "2026-12-04",
     "2026-12-05",
@@ -16,2172 +15,10 @@
     "2026-12-12",
     "2026-12-13",
     "2026-12-14",
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-16"
   ],
   "attractions": {
-    "attDumboFlyingElephant": {
-      "name": "小飞象",
-      "land": "奇想花园",
-      "days": {
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 50,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 50,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 10,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attFantasiaCarousel": {
-      "name": "幻想曲旋转木马",
-      "land": "奇想花园",
-      "days": {
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 12.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 12.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 10,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 15,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 10,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 15,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 19,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 10,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attJetPacks": {
-      "name": "喷气背包飞行器",
-      "land": "明日世界",
-      "days": {
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 27.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 50,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 25,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 30,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 35,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 30,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 12.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attTronLightcyclePowerRun": {
-      "name": "创极速光轮",
-      "land": "明日世界",
-      "days": {
-        "2026-12-01": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 75,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 75,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 45,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 10,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 80,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 30,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 40,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 62.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 50,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 75,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 40,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 20,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 45,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 45,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 75,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 75,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 50,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 50,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 50,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 50,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 60,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attAdventuresWinniePooh": {
-      "name": "小熊维尼历险记",
-      "land": "梦幻世界",
-      "days": {
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 35,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 35,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 35,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 35,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 20,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 35,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 30,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 40,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 19,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 25,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 25,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 25,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 25,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 10,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attHunnyPotSpin": {
-      "name": "旋转疯蜜罐",
-      "land": "梦幻世界",
-      "days": {
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 17.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 12.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 20,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 7.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 7.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 10,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 15,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 15,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 10,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attPeterPansFlight": {
-      "name": "小飞侠天空奇遇",
-      "land": "梦幻世界",
-      "days": {
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 35,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 35,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 25,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 45,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 15,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 25,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 30,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 25,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 35,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 10,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 15,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 35,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 35,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 10,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attSevenDwarfsMineTrain": {
-      "name": "七个小矮人矿山车",
-      "land": "梦幻世界",
-      "days": {
-        "2026-12-01": {
-          "avg": 60,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 70,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 70,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 80,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 40,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 120,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 62.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 85,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 62.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 70,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 55,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 32.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 15,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 50,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 50,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 50,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 55,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 55,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 60,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 60,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 65,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 65,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-15": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": []
-        }
-      }
-    },
-    "attVoyageToCrystalGrotto": {
-      "name": "晶彩奇航",
-      "land": "梦幻世界",
-      "days": {
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 25,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 10,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 20,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 10,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 15,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 19,
-              "wait": 15,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attRoaringRapids": {
-      "name": "雷鸣山漂流",
-      "land": "探险岛",
-      "days": {
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 15,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 15,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 75,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 75,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attSoaringOverHorizon": {
-      "name": "翱翔•飞越地平线",
-      "land": "探险岛",
-      "days": {
-        "2026-12-01": {
-          "avg": 10,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 50,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 50,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 50,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 10,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 90,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 35,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 60,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 40,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 40,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 7.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 35,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 35,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 50,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 50,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 55,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 55,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 45,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 45,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-15": {
-          "avg": 10,
-          "samples": 1,
-          "hourly": []
-        }
-      }
-    },
-    "attPiratesOfCaribbean": {
-      "name": "加勒比海盗——沉落宝藏之战",
-      "land": "宝藏湾",
-      "days": {
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 15,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 15,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 10,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 15,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 10,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 10,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 10,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attSlinkyDogSpin": {
-      "name": "弹簧狗团团转",
-      "land": "迪士尼·皮克斯玩具总动员",
-      "days": {
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 15,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 35,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 40,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 25,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 20,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 19,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attWoodysRoundUp": {
-      "name": "胡迪牛仔嘉年华",
-      "land": "迪士尼·皮克斯玩具总动员",
-      "days": {
-        "2026-12-01": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 32.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 5,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 35,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 50,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 30,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 30,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 19,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 5,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 5,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        }
-      }
-    },
-    "attZootopiaHotPursuit": {
-      "name": "疯狂动物城：热力追踪",
-      "land": "疯狂动物城",
-      "days": {
-        "2026-12-01": {
-          "avg": 60,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-04": {
-          "avg": 50,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 16,
-              "wait": 50,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-05": {
-          "avg": 57.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 40,
-              "samples": 1
-            },
-            {
-              "hour": 15,
-              "wait": 75,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-06": {
-          "avg": 35,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 60,
-              "samples": 1
-            },
-            {
-              "hour": 20,
-              "wait": 10,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-07": {
-          "avg": 52.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 10,
-              "wait": 70,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 35,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-08": {
-          "avg": 17.5,
-          "samples": 2,
-          "hourly": [
-            {
-              "hour": 8,
-              "wait": 20,
-              "samples": 1
-            },
-            {
-              "hour": 19,
-              "wait": 15,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-09": {
-          "avg": 20,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 14,
-              "wait": 20,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-10": {
-          "avg": 40,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 17,
-              "wait": 40,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-11": {
-          "avg": 45,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 11,
-              "wait": 45,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-12": {
-          "avg": 45,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 18,
-              "wait": 45,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-13": {
-          "avg": 30,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 9,
-              "wait": 30,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-14": {
-          "avg": 60,
-          "samples": 1,
-          "hourly": [
-            {
-              "hour": 13,
-              "wait": 60,
-              "samples": 1
-            }
-          ]
-        },
-        "2026-12-15": {
-          "avg": 10,
-          "samples": 1,
-          "hourly": []
-        }
-      }
-    },
     "attBecomeIronMan": {
       "name": "漫威英雄总部 – 变身钢铁侠",
       "land": "奇想花园",
@@ -2308,6 +145,264 @@
             {
               "hour": 13,
               "wait": 10,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
+    "attDumboFlyingElephant": {
+      "name": "小飞象",
+      "land": "奇想花园",
+      "days": {
+        "2026-12-04": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 50,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 15,
+              "wait": 50,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 10,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
+    "attFantasiaCarousel": {
+      "name": "幻想曲旋转木马",
+      "land": "奇想花园",
+      "days": {
+        "2026-12-04": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 12.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 15,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 12.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 10,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 15,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 10,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 15,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 19,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 10,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 5,
               "samples": 1
             }
           ]
@@ -2540,6 +635,153 @@
         }
       }
     },
+    "attJetPacks": {
+      "name": "喷气背包飞行器",
+      "land": "明日世界",
+      "days": {
+        "2026-12-04": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 27.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 15,
+              "wait": 50,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 25,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 30,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 35,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 30,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 12.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
     "attPixarAdventurousJourneyTomorrowland": {
       "name": "皮克斯奇旅",
       "land": "明日世界",
@@ -2684,6 +926,153 @@
         }
       }
     },
+    "attTronLightcyclePowerRun": {
+      "name": "创极速光轮",
+      "land": "明日世界",
+      "days": {
+        "2026-12-04": {
+          "avg": 75,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 75,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 45,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 10,
+              "samples": 1
+            },
+            {
+              "hour": 15,
+              "wait": 80,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 30,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 40,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 62.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 50,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 75,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 40,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 20,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 60,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 45,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 45,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 75,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 75,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 50,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 50,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 50,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 50,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 60,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 60,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
     "attTronRealm": {
       "name": "创界：雪佛兰数字挑战",
       "land": "明日世界",
@@ -2799,6 +1188,143 @@
             {
               "hour": 13,
               "wait": 0,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
+    "attAdventuresWinniePooh": {
+      "name": "小熊维尼历险记",
+      "land": "梦幻世界",
+      "days": {
+        "2026-12-04": {
+          "avg": 35,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 35,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 35,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 15,
+              "wait": 35,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 20,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 35,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 30,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 40,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 19,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 25,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 25,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 25,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 25,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 10,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 30,
               "samples": 1
             }
           ]
@@ -2921,6 +1447,153 @@
         }
       }
     },
+    "attHunnyPotSpin": {
+      "name": "旋转疯蜜罐",
+      "land": "梦幻世界",
+      "days": {
+        "2026-12-04": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 17.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 15,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 12.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 20,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 7.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 7.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 10,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 15,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 15,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 10,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
     "attOnceUponTimeAdventure": {
       "name": "漫游童话时光",
       "land": "梦幻世界",
@@ -2998,6 +1671,442 @@
             {
               "hour": 13,
               "wait": 20,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
+    "attPeterPansFlight": {
+      "name": "小飞侠天空奇遇",
+      "land": "梦幻世界",
+      "days": {
+        "2026-12-04": {
+          "avg": 35,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 35,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 25,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 15,
+              "wait": 45,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 15,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 25,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 30,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 25,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 35,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 10,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 15,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 35,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 35,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 10,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
+    "attSevenDwarfsMineTrain": {
+      "name": "七个小矮人矿山车",
+      "land": "梦幻世界",
+      "days": {
+        "2026-12-04": {
+          "avg": 70,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 70,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 80,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 40,
+              "samples": 1
+            },
+            {
+              "hour": 15,
+              "wait": 120,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 62.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 85,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 62.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 70,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 55,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 32.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 15,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 50,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 50,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 50,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 55,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 55,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 60,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 60,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 60,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 60,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 65,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 65,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-15": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": []
+        }
+      }
+    },
+    "attVoyageToCrystalGrotto": {
+      "name": "晶彩奇航",
+      "land": "梦幻世界",
+      "days": {
+        "2026-12-04": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 15,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 25,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 10,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 20,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 10,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 15,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 19,
+              "wait": 15,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 5,
               "samples": 1
             }
           ]
@@ -3192,6 +2301,186 @@
         }
       }
     },
+    "attRoaringRapids": {
+      "name": "雷鸣山漂流",
+      "land": "探险岛",
+      "days": {
+        "2026-12-04": {
+          "avg": 15,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 15,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 75,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 15,
+              "wait": 75,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
+    "attSoaringOverHorizon": {
+      "name": "翱翔•飞越地平线",
+      "land": "探险岛",
+      "days": {
+        "2026-12-04": {
+          "avg": 50,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 50,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 50,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 10,
+              "samples": 1
+            },
+            {
+              "hour": 15,
+              "wait": 90,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 35,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 60,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 40,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 40,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 7.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 35,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 35,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 50,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 50,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 55,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 55,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 45,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 45,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-15": {
+          "avg": 10,
+          "samples": 1,
+          "hourly": []
+        }
+      }
+    },
     "attVistaTrail": {
       "name": "古迹探索营的探索步行道",
       "land": "探险岛",
@@ -3280,6 +2569,143 @@
             {
               "hour": 13,
               "wait": 0,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
+    "attPiratesOfCaribbean": {
+      "name": "加勒比海盗——沉落宝藏之战",
+      "land": "宝藏湾",
+      "days": {
+        "2026-12-04": {
+          "avg": 15,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 15,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 10,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 15,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 10,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 10,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 10,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 10,
               "samples": 1
             }
           ]
@@ -3471,6 +2897,415 @@
               "samples": 1
             }
           ]
+        }
+      }
+    },
+    "attSlinkyDogSpin": {
+      "name": "弹簧狗团团转",
+      "land": "迪士尼·皮克斯玩具总动员",
+      "days": {
+        "2026-12-04": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 15,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 35,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 40,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 25,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 20,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 19,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
+    "attWoodysRoundUp": {
+      "name": "胡迪牛仔嘉年华",
+      "land": "迪士尼·皮克斯玩具总动员",
+      "days": {
+        "2026-12-04": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 32.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 5,
+              "samples": 1
+            },
+            {
+              "hour": 15,
+              "wait": 60,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 35,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 50,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 30,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 30,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 19,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 5,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 5,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        }
+      }
+    },
+    "attZootopiaHotPursuit": {
+      "name": "疯狂动物城：热力追踪",
+      "land": "疯狂动物城",
+      "days": {
+        "2026-12-04": {
+          "avg": 50,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 16,
+              "wait": 50,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-05": {
+          "avg": 57.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 40,
+              "samples": 1
+            },
+            {
+              "hour": 15,
+              "wait": 75,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-06": {
+          "avg": 35,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 60,
+              "samples": 1
+            },
+            {
+              "hour": 20,
+              "wait": 10,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-07": {
+          "avg": 52.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 10,
+              "wait": 70,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 35,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-08": {
+          "avg": 17.5,
+          "samples": 2,
+          "hourly": [
+            {
+              "hour": 8,
+              "wait": 20,
+              "samples": 1
+            },
+            {
+              "hour": 19,
+              "wait": 15,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-09": {
+          "avg": 20,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 14,
+              "wait": 20,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-10": {
+          "avg": 40,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 17,
+              "wait": 40,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-11": {
+          "avg": 45,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 11,
+              "wait": 45,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-12": {
+          "avg": 45,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 18,
+              "wait": 45,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-13": {
+          "avg": 30,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 9,
+              "wait": 30,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-14": {
+          "avg": 60,
+          "samples": 1,
+          "hourly": [
+            {
+              "hour": 13,
+              "wait": 60,
+              "samples": 1
+            }
+          ]
+        },
+        "2026-12-15": {
+          "avg": 10,
+          "samples": 1,
+          "hourly": []
         }
       }
     },
