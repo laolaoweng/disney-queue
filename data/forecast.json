@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T07:51:00Z",
+  "generatedAt": "2026-12-17T06:17:06Z",
   "parkId": "shdr",
   "basis": {
-    "days": 13,
-    "sampleSize": 4064
+    "days": 14,
+    "sampleSize": 4108
   },
   "curves": {
     "attBecomeIronMan": {
@@ -15,7 +15,7 @@
         5,
         null,
         10,
-        10,
+        8,
         5,
         5,
         10,
@@ -39,7 +39,7 @@
     },
     "attDumboFlyingElephant": {
       "weekday": [
-        null,
+        5,
         null,
         30,
         40,
@@ -69,7 +69,7 @@
     },
     "attFantasiaCarousel": {
       "weekday": [
-        null,
+        5,
         null,
         5,
         5,
@@ -129,7 +129,7 @@
     },
     "attBuzzLightyearPlanetRescue": {
       "weekday": [
-        null,
+        5,
         null,
         null,
         5,
@@ -195,7 +195,7 @@
         5,
         null,
         5,
-        null,
+        5,
         5,
         5,
         null,
@@ -249,13 +249,13 @@
     },
     "attTronLightcyclePowerRun": {
       "weekday": [
-        20,
+        15,
         null,
         50,
         50,
         null,
         60,
-        45,
+        52,
         40,
         75,
         75,
@@ -309,13 +309,13 @@
     },
     "attAdventuresWinniePooh": {
       "weekday": [
-        null,
+        5,
         null,
         40,
         25,
         null,
         30,
-        25,
+        30,
         20,
         35,
         30,
@@ -375,7 +375,7 @@
         10,
         null,
         20,
-        10,
+        15,
         10,
         30,
         15,
@@ -405,7 +405,7 @@
         null,
         null,
         20,
-        5,
+        8,
         15,
         15,
         15,
@@ -435,7 +435,7 @@
         5,
         null,
         40,
-        35,
+        40,
         10,
         35,
         30,
@@ -459,13 +459,13 @@
     },
     "attSevenDwarfsMineTrain": {
       "weekday": [
-        15,
+        12,
         null,
         70,
         60,
         null,
         65,
-        50,
+        65,
         45,
         70,
         55,
@@ -489,13 +489,13 @@
     },
     "attVoyageToCrystalGrotto": {
       "weekday": [
-        null,
+        5,
         null,
         10,
         5,
         null,
         5,
-        5,
+        18,
         5,
         30,
         20,
@@ -519,13 +519,13 @@
     },
     "attChallengeTrails": {
       "weekday": [
-        null,
+        5,
         null,
         null,
         5,
         null,
         10,
-        10,
+        12,
         5,
         10,
         30,
@@ -609,13 +609,13 @@
     },
     "attSoaringOverHorizon": {
       "weekday": [
-        5,
+        8,
         null,
         40,
         50,
         null,
         30,
-        20,
+        35,
         45,
         50,
         35,
@@ -639,7 +639,7 @@
     },
     "attVistaTrail": {
       "weekday": [
-        null,
+        0,
         null,
         null,
         0,
@@ -705,7 +705,7 @@
         5,
         null,
         10,
-        5,
+        12,
         5,
         15,
         10,
@@ -789,13 +789,13 @@
     },
     "attRexsRCRacer": {
       "weekday": [
-        null,
+        5,
         null,
         50,
         30,
         null,
         60,
-        60,
+        68,
         75,
         null,
         75,
@@ -819,7 +819,7 @@
     },
     "attSlinkyDogSpin": {
       "weekday": [
-        null,
+        5,
         null,
         20,
         null,
@@ -849,7 +849,7 @@
     },
     "attWoodysRoundUp": {
       "weekday": [
-        null,
+        5,
         null,
         30,
         20,
@@ -879,13 +879,13 @@
     },
     "attZootopiaHotPursuit": {
       "weekday": [
-        20,
+        15,
         null,
         70,
         45,
         null,
         60,
-        20,
+        45,
         20,
         50,
         40,
