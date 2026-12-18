@@ -2,16 +2,16 @@
   "schemaVersion": 1,
   "parkId": "shdr",
   "source": "queue-times",
-  "fetchedAt": "2026-12-18T01:33:08Z",
-  "updatedAt": "2026-12-18T01:32:12Z",
+  "fetchedAt": "2026-12-18T07:05:59Z",
+  "updatedAt": "2026-12-18T07:02:12Z",
   "waits": [
     {
       "attractionId": "attBecomeIronMan",
       "queueTimesId": 3896,
-      "waitMinutes": null,
-      "isOpen": false,
-      "status": "closed",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "waitMinutes": 5,
+      "isOpen": true,
+      "status": "operating",
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attDumboFlyingElephant",
@@ -19,7 +19,7 @@
       "waitMinutes": 5,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attFantasiaCarousel",
@@ -27,71 +27,71 @@
       "waitMinutes": 5,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attMarvelUniverse",
       "queueTimesId": 3082,
-      "waitMinutes": null,
-      "isOpen": false,
-      "status": "closed",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "waitMinutes": 0,
+      "isOpen": true,
+      "status": "operating",
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attBuzzLightyearPlanetRescue",
       "queueTimesId": 2999,
-      "waitMinutes": 5,
+      "waitMinutes": 10,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attJetPacks",
       "queueTimesId": 3000,
-      "waitMinutes": 5,
+      "waitMinutes": 10,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attPixarAdventurousJourneyTomorrowland",
       "queueTimesId": 16392,
-      "waitMinutes": null,
-      "isOpen": false,
-      "status": "closed",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "waitMinutes": 5,
+      "isOpen": true,
+      "status": "operating",
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attStitchEncounter",
       "queueTimesId": 3001,
-      "waitMinutes": null,
-      "isOpen": false,
-      "status": "closed",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "waitMinutes": 15,
+      "isOpen": true,
+      "status": "operating",
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attTronLightcyclePowerRun",
       "queueTimesId": 2985,
-      "waitMinutes": 25,
+      "waitMinutes": 50,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attTronRealm",
       "queueTimesId": 4076,
-      "waitMinutes": null,
-      "isOpen": false,
-      "status": "closed",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "waitMinutes": 0,
+      "isOpen": true,
+      "status": "operating",
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attAdventuresWinniePooh",
       "queueTimesId": 2991,
-      "waitMinutes": 5,
+      "waitMinutes": 20,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attAliceWonderlandMaze",
@@ -99,47 +99,47 @@
       "waitMinutes": 5,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attHunnyPotSpin",
       "queueTimesId": 2988,
-      "waitMinutes": 5,
+      "waitMinutes": 10,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attOnceUponTimeAdventure",
       "queueTimesId": 3080,
-      "waitMinutes": null,
-      "isOpen": false,
-      "status": "closed",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "waitMinutes": 15,
+      "isOpen": true,
+      "status": "operating",
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attPeterPansFlight",
       "queueTimesId": 2989,
-      "waitMinutes": 5,
+      "waitMinutes": 35,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attSevenDwarfsMineTrain",
       "queueTimesId": 2990,
-      "waitMinutes": 20,
+      "waitMinutes": 50,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attVoyageToCrystalGrotto",
       "queueTimesId": 2992,
-      "waitMinutes": 5,
+      "waitMinutes": 10,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attChallengeTrails",
@@ -147,15 +147,15 @@
       "waitMinutes": 5,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attJuniorExplorersCamp",
       "queueTimesId": 16370,
-      "waitMinutes": null,
-      "isOpen": false,
-      "status": "closed",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "waitMinutes": 5,
+      "isOpen": true,
+      "status": "operating",
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attRoaringRapids",
@@ -163,15 +163,15 @@
       "waitMinutes": null,
       "isOpen": false,
       "status": "closed",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attSoaringOverHorizon",
       "queueTimesId": 3002,
-      "waitMinutes": 10,
+      "waitMinutes": 50,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attVistaTrail",
@@ -179,7 +179,7 @@
       "waitMinutes": 0,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attExplorerCanoes",
@@ -187,7 +187,7 @@
       "waitMinutes": null,
       "isOpen": false,
       "status": "closed",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attPiratesOfCaribbean",
@@ -195,55 +195,55 @@
       "waitMinutes": 10,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attShipwreckShore",
       "queueTimesId": 2997,
-      "waitMinutes": null,
-      "isOpen": false,
-      "status": "closed",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "waitMinutes": 5,
+      "isOpen": true,
+      "status": "operating",
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attSirensRevenge",
       "queueTimesId": 2998,
-      "waitMinutes": null,
-      "isOpen": false,
-      "status": "closed",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "waitMinutes": 5,
+      "isOpen": true,
+      "status": "operating",
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attRexsRCRacer",
       "queueTimesId": 5633,
-      "waitMinutes": 5,
+      "waitMinutes": 75,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attSlinkyDogSpin",
       "queueTimesId": 5634,
-      "waitMinutes": 5,
+      "waitMinutes": 20,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attWoodysRoundUp",
       "queueTimesId": 5635,
-      "waitMinutes": 5,
+      "waitMinutes": 30,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     },
     {
       "attractionId": "attZootopiaHotPursuit",
       "queueTimesId": 12392,
-      "waitMinutes": 30,
+      "waitMinutes": 50,
       "isOpen": true,
       "status": "operating",
-      "lastUpdated": "2026-12-18T01:32:12Z"
+      "lastUpdated": "2026-12-18T07:02:12Z"
     }
   ]
 }
