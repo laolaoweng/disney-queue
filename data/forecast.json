@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T09:42:21Z",
+  "generatedAt": "2026-12-22T07:56:25Z",
   "parkId": "shdr",
   "basis": {
     "days": 14,
-    "sampleSize": 4178
+    "sampleSize": 4200
   },
   "curves": {
     "attBecomeIronMan": {
@@ -16,11 +16,11 @@
         null,
         10,
         8,
-        5,
+        7,
         null,
         8,
         null,
-        5
+        null
       ],
       "weekend": [
         null,
@@ -40,13 +40,13 @@
     "attDumboFlyingElephant": {
       "weekday": [
         5,
-        5,
+        10,
         40,
         40,
         null,
         10,
         30,
-        8,
+        15,
         null,
         25,
         null,
@@ -76,11 +76,11 @@
         null,
         5,
         5,
-        5,
+        7,
         null,
         15,
         null,
-        30
+        null
       ],
       "weekend": [
         null,
@@ -110,7 +110,7 @@
         null,
         0,
         null,
-        0
+        null
       ],
       "weekend": [
         null,
@@ -159,18 +159,18 @@
     },
     "attJetPacks": {
       "weekday": [
-        5,
-        5,
+        null,
+        18,
         50,
         30,
         null,
         40,
         40,
-        15,
+        23,
         null,
         35,
         null,
-        20
+        null
       ],
       "weekend": [
         null,
@@ -249,18 +249,18 @@
     },
     "attTronLightcyclePowerRun": {
       "weekday": [
-        15,
-        25,
+        10,
+        38,
         60,
         50,
         null,
         60,
         52,
-        45,
+        62,
         null,
         98,
         null,
-        60
+        null
       ],
       "weekend": [
         null,
@@ -290,7 +290,7 @@
         null,
         0,
         null,
-        0
+        null
       ],
       "weekend": [
         null,
@@ -310,17 +310,17 @@
     "attAdventuresWinniePooh": {
       "weekday": [
         5,
-        5,
+        18,
         30,
         25,
         null,
         30,
         30,
-        20,
+        28,
         null,
         30,
         null,
-        5
+        null
       ],
       "weekend": [
         null,
@@ -376,11 +376,11 @@
         null,
         20,
         15,
-        10,
+        13,
         null,
         28,
         null,
-        10
+        null
       ],
       "weekend": [
         null,
@@ -406,7 +406,7 @@
         null,
         20,
         8,
-        15,
+        13,
         null,
         18,
         null,
@@ -436,11 +436,11 @@
         null,
         40,
         40,
-        22,
+        27,
         null,
         25,
         null,
-        15
+        null
       ],
       "weekend": [
         null,
@@ -459,18 +459,18 @@
     },
     "attSevenDwarfsMineTrain": {
       "weekday": [
-        12,
-        20,
+        10,
+        35,
         90,
         60,
         null,
         65,
         65,
-        48,
+        57,
         null,
         65,
         null,
-        50
+        null
       ],
       "weekend": [
         null,
@@ -496,11 +496,11 @@
         null,
         5,
         18,
-        8,
+        15,
         null,
         25,
         null,
-        15
+        null
       ],
       "weekend": [
         null,
@@ -526,7 +526,7 @@
         null,
         10,
         12,
-        5,
+        17,
         null,
         22,
         null,
@@ -609,18 +609,18 @@
     },
     "attSoaringOverHorizon": {
       "weekday": [
-        8,
         10,
+        25,
         30,
         50,
         null,
         30,
         35,
-        48,
+        52,
         null,
         55,
         null,
-        10
+        null
       ],
       "weekend": [
         null,
@@ -700,17 +700,17 @@
     "attPiratesOfCaribbean": {
       "weekday": [
         5,
-        10,
+        8,
         10,
         5,
         null,
         10,
         12,
-        8,
+        15,
         null,
         12,
         null,
-        5
+        null
       ],
       "weekend": [
         null,
@@ -790,17 +790,17 @@
     "attRexsRCRacer": {
       "weekday": [
         5,
-        5,
+        28,
         75,
         30,
         null,
         60,
         68,
-        75,
+        85,
         null,
         90,
         null,
-        60
+        null
       ],
       "weekend": [
         null,
@@ -826,11 +826,11 @@
         null,
         null,
         30,
-        25,
+        30,
         null,
         30,
         null,
-        20
+        null
       ],
       "weekend": [
         null,
@@ -850,17 +850,17 @@
     "attWoodysRoundUp": {
       "weekday": [
         5,
-        5,
+        8,
         30,
         20,
         null,
         30,
         40,
-        30,
+        45,
         null,
         35,
         null,
-        20
+        null
       ],
       "weekend": [
         null,
@@ -879,18 +879,18 @@
     },
     "attZootopiaHotPursuit": {
       "weekday": [
-        15,
-        30,
+        10,
+        55,
         70,
         45,
         null,
         60,
         45,
-        35,
+        53,
         null,
         65,
         null,
-        15
+        null
       ],
       "weekend": [
         null,
