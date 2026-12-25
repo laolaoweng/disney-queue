@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T04:29:01Z",
+  "generatedAt": "2026-12-25T02:39:36Z",
   "parkId": "shdr",
   "basis": {
     "days": 14,
-    "sampleSize": 4220
+    "sampleSize": 4242
   },
   "curves": {
     "attBecomeIronMan": {
@@ -12,7 +12,7 @@
         null,
         null,
         5,
-        5,
+        null,
         5,
         10,
         8,
@@ -20,7 +20,7 @@
         null,
         5,
         null,
-        null
+        10
       ],
       "weekend": [
         null,
@@ -41,8 +41,8 @@
       "weekday": [
         5,
         10,
-        40,
-        40,
+        35,
+        null,
         5,
         10,
         30,
@@ -50,7 +50,7 @@
         null,
         20,
         null,
-        null
+        5
       ],
       "weekend": [
         null,
@@ -71,8 +71,8 @@
       "weekday": [
         5,
         5,
-        15,
-        5,
+        12,
+        null,
         5,
         5,
         5,
@@ -80,7 +80,7 @@
         null,
         20,
         null,
-        null
+        10
       ],
       "weekend": [
         null,
@@ -102,7 +102,7 @@
         null,
         null,
         0,
-        0,
+        null,
         0,
         0,
         0,
@@ -110,7 +110,7 @@
         null,
         0,
         null,
-        null
+        0
       ],
       "weekend": [
         null,
@@ -132,7 +132,7 @@
         5,
         5,
         5,
-        5,
+        null,
         5,
         5,
         5,
@@ -140,7 +140,7 @@
         null,
         10,
         null,
-        null
+        5
       ],
       "weekend": [
         null,
@@ -161,8 +161,8 @@
       "weekday": [
         5,
         18,
-        50,
-        30,
+        40,
+        null,
         5,
         40,
         20,
@@ -170,7 +170,7 @@
         null,
         30,
         null,
-        null
+        20
       ],
       "weekend": [
         null,
@@ -192,7 +192,7 @@
         null,
         null,
         5,
-        5,
+        null,
         5,
         5,
         5,
@@ -251,8 +251,8 @@
       "weekday": [
         20,
         38,
-        60,
-        50,
+        55,
+        null,
         40,
         60,
         68,
@@ -260,7 +260,7 @@
         null,
         120,
         null,
-        null
+        60
       ],
       "weekend": [
         null,
@@ -282,7 +282,7 @@
         null,
         null,
         0,
-        0,
+        null,
         0,
         0,
         0,
@@ -290,7 +290,7 @@
         null,
         0,
         null,
-        null
+        0
       ],
       "weekend": [
         null,
@@ -311,8 +311,8 @@
       "weekday": [
         5,
         18,
-        30,
-        25,
+        35,
+        null,
         35,
         30,
         32,
@@ -320,7 +320,7 @@
         null,
         30,
         null,
-        null
+        20
       ],
       "weekend": [
         null,
@@ -342,7 +342,7 @@
         null,
         5,
         5,
-        5,
+        null,
         5,
         5,
         5,
@@ -372,7 +372,7 @@
         5,
         5,
         10,
-        10,
+        null,
         15,
         20,
         15,
@@ -380,7 +380,7 @@
         null,
         40,
         null,
-        null
+        15
       ],
       "weekend": [
         null,
@@ -431,8 +431,8 @@
       "weekday": [
         5,
         5,
-        20,
-        5,
+        18,
+        null,
         40,
         40,
         52,
@@ -440,7 +440,7 @@
         null,
         20,
         null,
-        null
+        20
       ],
       "weekend": [
         null,
@@ -461,8 +461,8 @@
       "weekday": [
         18,
         35,
-        90,
-        60,
+        70,
+        null,
         45,
         65,
         75,
@@ -470,7 +470,7 @@
         null,
         75,
         null,
-        null
+        30
       ],
       "weekend": [
         null,
@@ -492,7 +492,7 @@
         5,
         5,
         5,
-        5,
+        null,
         5,
         5,
         20,
@@ -500,7 +500,7 @@
         null,
         30,
         null,
-        null
+        5
       ],
       "weekend": [
         null,
@@ -521,8 +521,8 @@
       "weekday": [
         5,
         5,
-        5,
-        5,
+        8,
+        null,
         5,
         10,
         12,
@@ -530,7 +530,7 @@
         null,
         15,
         null,
-        null
+        5
       ],
       "weekend": [
         null,
@@ -552,7 +552,7 @@
         null,
         null,
         5,
-        5,
+        null,
         5,
         5,
         5,
@@ -611,8 +611,8 @@
       "weekday": [
         8,
         25,
-        30,
-        50,
+        32,
+        null,
         45,
         30,
         45,
@@ -620,7 +620,7 @@
         null,
         75,
         null,
-        null
+        20
       ],
       "weekend": [
         null,
@@ -642,7 +642,7 @@
         0,
         0,
         0,
-        0,
+        null,
         0,
         0,
         0,
@@ -650,7 +650,7 @@
         null,
         0,
         null,
-        null
+        0
       ],
       "weekend": [
         null,
@@ -701,8 +701,8 @@
       "weekday": [
         5,
         8,
-        10,
-        5,
+        12,
+        null,
         10,
         10,
         20,
@@ -710,7 +710,7 @@
         null,
         15,
         null,
-        null
+        5
       ],
       "weekend": [
         null,
@@ -732,7 +732,7 @@
         null,
         null,
         5,
-        5,
+        null,
         5,
         5,
         5,
@@ -762,7 +762,7 @@
         null,
         null,
         5,
-        5,
+        null,
         5,
         5,
         5,
@@ -791,8 +791,8 @@
       "weekday": [
         5,
         28,
-        75,
-        30,
+        58,
+        null,
         30,
         60,
         68,
@@ -800,7 +800,7 @@
         null,
         105,
         null,
-        null
+        30
       ],
       "weekend": [
         null,
@@ -830,7 +830,7 @@
         null,
         30,
         null,
-        null
+        5
       ],
       "weekend": [
         null,
@@ -852,7 +852,7 @@
         5,
         8,
         30,
-        20,
+        null,
         10,
         30,
         35,
@@ -860,7 +860,7 @@
         null,
         40,
         null,
-        null
+        10
       ],
       "weekend": [
         null,
@@ -881,8 +881,8 @@
       "weekday": [
         25,
         55,
-        70,
-        45,
+        65,
+        null,
         50,
         60,
         68,
@@ -890,7 +890,7 @@
         null,
         90,
         null,
-        null
+        30
       ],
       "weekend": [
         null,
